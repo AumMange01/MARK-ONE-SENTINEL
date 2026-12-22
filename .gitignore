@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Sensitive logs
+*.log
+sample_logs/*
+
+# Local learning exercises
+practice/
